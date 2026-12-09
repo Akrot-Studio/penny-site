@@ -71,7 +71,7 @@ Each step marked **[owner]** needs the owner; **[approval]** means Claude does i
    `docs/BUILD.md` and the other docs that name `site/`. Links to `https://penny.akrot.app` in the app stay as they are.
    `tools/pro-codes.js` keeps managing promo codes in D1 (it uses `--remote`, no project needed).
 9. **[owner]** Delete the `CLOUDFLARE_API_TOKEN` secret from `penny-source` and revoke that token if nothing else uses it.
-10. Update the studio toolkit doc (`docs/AKROT-CLAUDE-TOOLKIT.md`) and the `akrot-website-studio` skill, which point at `H:/penny/site`.
+10. Update the studio toolkit doc (`docs/AKROT-CLAUDE-TOOLKIT.md`) and the `akrot-website-studio` skill, which point at `H:/Akrot Studio/Penny/penny/site`.
 
 From then on: a push to `main` of `penny-site` deploys penny.akrot.app; other branches get preview addresses.
 
