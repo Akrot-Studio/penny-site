@@ -6,7 +6,14 @@ name = "penny-site"
 pages_build_output_dir = "dist/site"
 compatibility_date = "2026-10-01"
 
+# Databases in the akrotstudio Cloudflare account (design approved 9 Dec 2026). The ids are filled in when they are created.
 [[d1_databases]]
-binding = "NEWSLETTER"
-database_name = "penny-newsletter"
-database_id = "8f5b42c9-5538-4575-aaa4-0a50705dbf1d"
+binding = "PENNY"
+database_name = "penny"
+database_id = "SET-AT-STEP-2"   # license codes (functions/api/redeem.js)
+migrations_dir = "migrations"
+
+[[d1_databases]]
+binding = "STUDIO"
+database_name = "akrot-studio"
+database_id = "SET-AT-STEP-2"   # newsletter and unsubscribe; its migrations are applied from akrot-site

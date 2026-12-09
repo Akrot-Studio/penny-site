@@ -4,7 +4,7 @@
   "description": "Penny's website, https://penny.akrot.app (Cloudflare Pages). No dependencies.",
   "scripts": {
     "build": "node tools/build-site.js",
-    "test": "node --test tests/site.test.js",
+    "test": "node --test tests/site.test.js tests/functions.test.js",
     "sync": "node tools/sync-from-app.js"
   }
 }
